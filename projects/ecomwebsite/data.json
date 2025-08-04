@@ -1,0 +1,40 @@
+   [
+    {
+        "name":"medicine1",
+        "price":1400,
+        "img":"images/1.jpg"
+
+    },
+
+     {
+        "name":"medicine2",
+        "price":1500,
+        "img":"images/2.jpg"
+
+    },
+
+     {
+        "name":"medicine3",
+        "price":2000,
+        "img":"images/3.jpg"
+
+    },
+     {
+        "name":"medicine4",
+        "price":800,
+        "img":"images/8.jpg"
+
+    },
+     {
+        "name":"medicine5",
+        "price":100,
+        "img":"images/8.jpg"
+
+    },
+     {
+        "name":"medicine6",
+        "price":100,
+        "img":"images/6.jpg"
+
+    }
+]

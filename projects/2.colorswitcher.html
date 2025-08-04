@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+ 
+body{
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    height: 100vh;
+    display: flex;
+    
+    overflow: hidden;
+}
+
+
+
+    p{
+        display: inline-block;
+        width:100px;
+        height: 100px;
+        border: 2px solid black;
+        
+
+    }
+    #a1{
+        background-color: aqua;
+    }
+     #a2{
+        background-color: rgb(255, 21, 0);
+    }
+     #a3{
+        background-color: blue;
+    }
+     #a4{
+        background-color:pink;
+    }
+
+
+</style>
+<body>
+    <div>
+    <h1>color switcher</h1>
+   <p class="p1" id="a1" ></p>
+   <p class="p1"id="a2"></p>
+   <p class="p1" id="a3"></p>
+   <p class="p1" id="a4"></p>
+   </div>
+</body>
+<script type="text/javascript">
+    let box =document.querySelector("body")
+    let p1=document.querySelectorAll(".p1")
+    // p1.forEach(function(el){
+    //     el.addEventListener("click",bgColor)
+
+    // })                                                                             
+
+
+    document.getElementById("a1").addEventListener("click",bgColor)
+
+    document.getElementById("a2").addEventListener("click",bgColor)
+
+    document.getElementById("a3").addEventListener("click",bgColor)
+
+    document.getElementById("a4").addEventListener("click",bgColor)
+      
+
+    function bgColor(e){
+        let color=window.getComputedStyle(e.target).backgroundColor
+        box.style.background=color
+    }
+
+  </script>

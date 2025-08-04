@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> digital  clock</title>
+    <style>
+        body{
+            background-color: black;
+            display: flex;
+            height: 100vh;
+            align-items: center;
+            justify-content: center;
+            overflow-y:hidden ;
+        }
+        div{
+            color: azure;
+            font-size: larger;
+            
+            
+        }
+        #button{
+            background-color: rgb(6, 176, 119);
+            width: 150px;
+            border-radius: 20px;
+            margin: auto;
+            text-align: center; 
+        
+        }
+        #clock{
+            width: 400px;
+            height: 100px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            background-color: rgb(0, 166, 255);
+            border-radius: 20px;
+            margin-top: 10px;
+            color: rgb(237, 238, 239);
+            font-size: 30px;
+
+            
+            
+            
+
+        }
+
+    </style>
+</head>
+<body>
+        <div>
+            <div id="button"><span>Local Time</span></div>
+            <div id="clock"></div>
+
+        </div>
+
+
+</body>
+<script type="text/javascript">
+    const clock=document.getElementById("clock");
+
+
+    setInterval(function(){
+        let date=new Date();
+        clock.innerHTML=date.toLocaleTimeString();                                                                      
+    },1000)                            
+
+</script>
+</html>
